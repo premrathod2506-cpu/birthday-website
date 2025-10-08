@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Happy Birthday!</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="container">
+        <h1 class="birthday-message" id="birthday-message">Happy Birthday, Anjali!</h1>
+        <p class="subtitle">Wishing you a day full of love, joy, and surprises!</p>
+
+        <!-- Countdown timer removed as per request -->
+
+        <div id="photo-slideshow" class="photo-slideshow">
+            <img src="./1.jpg" alt="Photo 1" />
+            <img src="./2.jpg" alt="Photo 2" />
+            <img src="./3.jpg" alt="Photo 3" />
+        </div>
+
+        <div class="cake-container">
+            <div class="cake">
+                <div class="cake-layer"></div>
+                <div class="cake-layer"></div>
+                <div class="cake-layer"></div>
+                <div class="candles">
+                    <div class="candle twenty">
+                        <div class="number">2</div>
+                    </div>
+                    <div class="candle twenty">
+                        <div class="number">4</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Share buttons removed as per request -->
+
+        <div id="balloons-container"></div>
+        <canvas id="fireworks"></canvas>
+        <div id="confetti-container"></div>
+    </div>
+
+    <audio id="background-music" autoplay loop style="display:none;">
+        <source src="birthday-music.mp3" type="audio/mpeg" />
+        Your browser does not support the audio element.
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
